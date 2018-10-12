@@ -1,4 +1,4 @@
-# Bitácora
+## Bitácora
 
 * 9/10/2018: Se inició con el desarrollo de historias de usuario.
 * 10/10/2018: Se dividieron algunas historias de usuario en tareas, se hizo la lista de features.

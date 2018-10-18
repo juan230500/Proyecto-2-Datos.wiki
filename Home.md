@@ -2,4 +2,5 @@
 
 * 9/10/2018: Se inició con el desarrollo de historias de usuario.
 * 10/10/2018: Se dividieron algunas historias de usuario en tareas, se hizo la lista de features.
-* 11/10/2018: Se fue a dos consultas, una con el profesor y otra con el tutor. Se creó el diagrama de clases, se agregaron más historias de usuario, se terminó la división de historias de usuario en tareas,se asignó tiempo para las tareas, se definió el minimal system span y la distribución por criticalidad .Ademas de eso se asignan las tareas a cada integrante. 
+* 11/10/2018: Se fue a dos consultas, una con el profesor y otra con el tutor. Se creó el diagrama de clases, se agregaron más historias de usuario, se terminó la división de historias de usuario en tareas,se asignó tiempo para las tareas, se definió el minimal system span y la distribución por criticalidad .Ademas de eso se asignan las tareas a cada integrante.
+* 18/10/2018: Se realizaron los primeros trabajos en la clase Caballero, definiendo métodos para movimiento del mismo en interfaz. 

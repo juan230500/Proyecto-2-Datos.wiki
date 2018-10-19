@@ -11,7 +11,7 @@
 * Que el árbol B se dibuje en pantalla(8 horas)
 
 ***
-#Juan Pablo(50 horas)
+# Juan Pablo(50 horas)
 
 ***
 * Aumentar la cantidad de dragones en un 20% en cada alineación entrante.(2 horas)

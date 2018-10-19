@@ -5,8 +5,11 @@ GoS  es un juego side scroller que es basicamente una caballero medieval montado
 * Resistencia (de 1 a 3): indica que tantos dispararon soportan antes de morir.
 * Clase: comandante (solo 1 por oleada), capitanes (tienen grupos de dragones y capitanes
 bajo su control) e infantería.
-● Padre. Cada dragón tiene un padre (menos el primer dragon). Esto se asigna aleatoriamente
+* Padre. Cada dragón tiene un padre (menos el primer dragon). Esto se asigna aleatoriamente
 a la hora de crearlo. Un dragón no puede ser el padre de más de dos dragones. 
+
+***
+
 Los enemigos atacan en oleadas que se adaptan cuando uno de sus miembros son eliminados segun sean ordenandos mediante los siguientes metodos:
 * Inicialmente aparecen en completo desorden, en un layout similar al de space invaders, pero
 a lo interno no tienen ningún orden.

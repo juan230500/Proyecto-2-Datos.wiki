@@ -42,7 +42,7 @@
 * Finalizar continuando la ejecución.(4 horas)
 
 ***
-#Andrey(48 horas)
+# Andrey(48 horas)
 
 ***
 * Animación del fin del juego en la pantalla de juego(2 horas)

@@ -1,4 +1,4 @@
-GoS  es un juego side scroller que es basicamente una caballero medieval montado en un grifo que se puede mover hacia cualquier direccion pero el escenario como los enmigos se mueven hacia la izquierda.Tambien el  grifo puede atacar a los enemigos para defenderse.Los enemigos cuentan con las siguientes caracteristicas:
+GoS  es un juego side scroller que funciona mediante internet el cual es basicamente una caballero medieval montado en un grifo que se puede mover hacia cualquier direccion pero el escenario como los enmigos se mueven hacia la izquierda.Tambien el  grifo puede atacar a los enemigos para defenderse.Los enemigos cuentan con las siguientes caracteristicas:
 * Nombre generado aleatoriamente.
 * Velocidad de recarga de fuego (de 1 a 100)
 * Edad (de 1 a 1000 años). No hay dos dragones con la misma edad por oleada.
@@ -19,4 +19,4 @@ a lo interno no tienen ningún orden.
 * Arbol binario por familias. Visualmente se debe ver la alineación de los dragones como un
 árbol. Si el padre de uno o más dragones mueren, se les busca un reemplazo.
 * Árbol AVL por edades.
-Como ultimo punto el juego funciona mediante internet 
+ 

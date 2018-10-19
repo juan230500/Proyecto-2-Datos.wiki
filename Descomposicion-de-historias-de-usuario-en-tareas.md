@@ -27,13 +27,13 @@
 
 ***
 ### 6.Yo como usuario me gustaría que hubiesen dragones que se distingan por las siguientes características:
-Nombre 
-Velocidad de recarga de fuego
-Edad (de 1 a 1000 años)
-Resistencia
-Clase: comandante, capitanes y infantería.
-Padre
-para que sea un juego más estratégico.
+###Nombre 
+###Velocidad de recarga de fuego
+###Edad (de 1 a 1000 años)
+###Resistencia
+###Clase: comandante, capitanes y infantería.
+###Padre
+###para que sea un juego más estratégico.
 
 
 

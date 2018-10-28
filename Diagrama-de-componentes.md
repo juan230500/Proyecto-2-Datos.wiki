@@ -1,1 +1,1 @@
-![](https://github.com/juan230500/Proyecto-2-Datos/blob/master/src/Documentacion/Componenetes.png)
+![](https://i.imgur.com/DxWajoc.png)

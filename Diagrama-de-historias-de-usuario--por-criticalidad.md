@@ -1,1 +1,1 @@
-![](https://github.com/juan230500/Proyecto-2-Datos/blob/master/src/Documentacion/Captura%20de%20pantalla%20de%202018-10-19%2005-24-01.png)
+![](https://github.com/juan230500/Proyecto-2-Datos/blob/master/src/Documentacion/Captura%20de%20pantalla%20de%202018-10-19%2005-24-01.png)![](https://github.com/juan230500/Proyecto-2-Datos/blob/master/src/main/java/Documentacion/Captura%20de%20pantalla%20de%202018-10-19%2005-24-01.png)

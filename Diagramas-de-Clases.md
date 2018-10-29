@@ -4,3 +4,5 @@
 
 ### Diagrama de clases final
 
+![](https://i.imgur.com/gahyXmM.png)
+
